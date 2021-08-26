@@ -13,3 +13,19 @@
 # 개발자 remote 설정
 - knut-cs/Curriculum : parent(부모 레포)
 - wjdrkfka3/Curriculum : origin(포크 레포)
+
+# 저장소 가져오기 및 remote 설정
+- `git clone -b develop git@github.com:knut-cs/Curriculum.git`
+- `cd Curriculum`
+- `git remote rename origin parent`
+- `git remote add origin git@github.com:wjdrkfka3/Curriculum.git`
+
+# 브랜치 생성 및 작업
+- `git checkout -b feat-10/grade3_subject_title`
+[코딩 작업]
+- `git add (작업한파일들)`
+- `git commit -m "feat: Add grade1 subject title (#10)"`
+- `git push origin feat-10/grade3_subject_title`
+
+# 로컬 갱신 방법
+- `git pull parent develop`
