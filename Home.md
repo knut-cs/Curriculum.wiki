@@ -12,4 +12,4 @@
 
 # 개발자 remote 설정
 - knut-cs/Curriculum : parent(부모 레포)
-- wjdrkfka3/Curriculum : origin(포크뜬 내 레포)
+- wjdrkfka3/Curriculum : origin(포크 레포)
