@@ -4,7 +4,7 @@
 
 
 # 개발자를 위한 가이드라인
-- 개발자 초기 설정
+- [개발자 초기 설정](https://github.com/knut-cs/Curriculum/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
 - 1. 이슈 작성 (parent)
 - 2. 이슈 확인 (parent)
 - 3. 브랜치 만들기 (local)
