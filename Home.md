@@ -8,5 +8,5 @@
 
 # 개발자를 위한 가이드라인
 - [개발자 초기 설정](https://github.com/knut-cs/Curriculum/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
-- [개발자 프로세스](https://github.com/knut-cs/Curriculum/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
 - 개발자 Branch 및 Commit 컨벤션
+- [개발자 프로세스](https://github.com/knut-cs/Curriculum/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
