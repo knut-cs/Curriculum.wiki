@@ -1,5 +1,6 @@
 # Curriculum 에 대하여..
-- Curriculum은 2021년 한국교통대학교 컴퓨터공학과 커리큘럼을 설명하는 페이지를 web-skills 를 fork 하여 만들었습니다.
+- Curriculum은 [web-skills](https://github.com/andreasbm/web-skills) 를 fork 하여 2021년 한국교통대학교 컴퓨터공학과 커리큘럼을 설명하는 페이지를 만드는 프로젝트입니다.
+- 저희의 Git Branch 전략은 GitHub Flow 를 주로 참고하였으며 저희의 특수한 프로젝트 상황에 맞추어 조금 변형하여 사용하였습니다.
 - 2021년 충북 오픈소스SW 커뮤니티 프로그램의 참여자 정가람, 신기원, 곽지훈이 참여하였습니다.
 
 
