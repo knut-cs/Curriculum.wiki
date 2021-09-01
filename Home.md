@@ -3,11 +3,11 @@
 - bugfix : 버그 수정
 - docs : 문서 추가 및 수정
 
-# 커밋메세지 작성 방법
+# 커밋메세지 작성 예
 - feat: Add initial commit
 - feat: Add initial commit (#1111)
 
-# 브랜치 이름 작성 방법
+# 브랜치 이름 작성 예
 - feat-1/initial_commit
 
 # 개발자 remote 설정
