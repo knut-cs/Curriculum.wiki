@@ -3,7 +3,7 @@
 - 저희의 Git Branch 전략은 GitHub Flow 를 참고하였고 협업 프로젝트 상황에 맞추어 조금 변형하여 사용하였습니다.
 - 2021년 충북 오픈소스SW 커뮤니티 프로그램의 한국교통대학교 [정가람](https://github.com/wjdrkfka3), [신기원](https://github.com/Shingiwon), [곽지훈](https://github.com/YUJACHA825) 학생이 참여하였습니다.
 - 누구나 이 프로젝트에 참여하여 기여할 수 있습니다!
-- _해당 프로젝트에 기여하길 원하신다면 [개발자를 위한 가이드라인](https://github.com/knut-cs/Curriculum/wiki#%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8) 항목을 참조하세요._
+- _해당 프로젝트에 기여하길 원하신다면 [CONTRIBUTE.md](https://github.com/knut-cs/Curriculum/wiki#%EA%B0%9C%EB%B0%9C%EC%9E%90%EB%A5%BC-%EC%9C%84%ED%95%9C-%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8) 항목을 참조하세요._
 
 
 # 개발자를 위한 가이드라인
