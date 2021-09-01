@@ -5,11 +5,4 @@
 
 # 개발자를 위한 가이드라인
 - [개발자 초기 설정](https://github.com/knut-cs/Curriculum/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
-- 1. 이슈 작성 (parent)
-- 2. 이슈 확인 (parent)
-- 3. 브랜치 만들기 (local)
-- 4. 브랜치에 커밋 올리기 (local)
-- 5. 브랜치 Push (local->origin)
-- 6. 브랜치 Pull Request (origin->parent)
-- 7. PR 리뷰 (parent)
-- 8. PR Merge (parent)
+- [개발자 프로세스](https://github.com/knut-cs/Curriculum/wiki/%EA%B0%9C%EB%B0%9C%EC%9E%90-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4)
