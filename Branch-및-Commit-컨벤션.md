@@ -10,7 +10,7 @@
 - (예) docs-1234/contribute
 
 # Commit 컨벤션
-- "분류: 동사원형(첫글자 대문자) 작업내용 (#티켓번호)" 형태로 Commit 을 작성해주세요.
+- "분류: 동사원형(첫글자 대문자) 작업내용 (#티켓번호)" 형태로 commit 메세지를 작성해주세요.
 - 분류 뒤 띄어쓰기를 유의하여 작성해주세요.
 - (예) feat: Add initial commit (#1234)
 - (예) feat: Delete unnecessary imgs (#1234)
