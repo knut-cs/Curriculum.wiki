@@ -1,4 +1,4 @@
-<img src="https://github.com/knut-cs/Curriculum/blob/develop/demo.gif?raw=true" width="800" />
+<img src="https://raw.githubusercontent.com/knut-cs/Curriculum/master/demo.gif?raw=true" width="800" />
 
 
 # Curriculum 에 대하여..
