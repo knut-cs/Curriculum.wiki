@@ -15,4 +15,4 @@
 - (예) feat: Add initial commit (#1234)
 - (예) feat: Delete unnecessary imgs (#1234)
 - (예) hot-fix: Fix no response (#1234)
-- (예) docs: Add readme.md (#1234)
+- (예) docs: Add first readme (#1234)
