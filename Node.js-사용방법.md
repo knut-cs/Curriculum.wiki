@@ -1,2 +1,2 @@
-## 1. Node.js 설치 방법
--https://nodejs.org/ko/
+## 1. Node.js 설치 
+- https://nodejs.org/ko/
